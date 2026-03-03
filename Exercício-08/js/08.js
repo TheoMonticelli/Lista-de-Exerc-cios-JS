@@ -4,12 +4,10 @@ let C = parseInt(Math.random()*21);
 let X = parseInt(Math.random()*11);
 let equaçao = A*(X**2) + (B*X) + C;
 
-
 console.log(A);
 console.log(B);
 console.log(C);
 console.log(X);
-
 
 document.getElementById('elA').textContent = ` O valor de A é:  ${A} `;
 document.getElementById('elB').textContent = ` O valor de B é:  ${B} `;
