@@ -1,0 +1,1 @@
+Exercício 06 de JavaScript
